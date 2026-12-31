@@ -74,7 +74,7 @@ I enjoy working with data, exploring patterns and transforming information into 
 
 ## 🤝 Connect With Me
 
-- LinkedIn: 
+- LinkedIn: https://github.com/salianshrajana-alt
 ---
 
 ### ✨ Learn • Build • Analyse • Grow
